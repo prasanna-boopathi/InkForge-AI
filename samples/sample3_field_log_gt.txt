@@ -1,0 +1,8 @@
+Field Observation Log #14B
+Site: Sector 4 Creek Tributary
+~~Weather: Clear sunny 24C~~
+Water temperature recorded at 14.2C
+pH probe read 6.8 before calibration
+
+[Margin Notes]
+RE-TEST pH

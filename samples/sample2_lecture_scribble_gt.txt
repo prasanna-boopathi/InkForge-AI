@@ -1,0 +1,8 @@
+PHYS 201 - Lecture 8 Notes
+Kinetic & Potential Energy conservation
+mgh + 0.5mv^2 = Total Energy (const)
+~~Assume zero friction at boundary~~
+Severe turb[ILLEGIBLE]nce observed in vortex
+
+[Margin Notes]
+Exam Q3!! *See Chap 4
